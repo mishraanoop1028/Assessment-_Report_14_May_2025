@@ -1,0 +1,20 @@
+[
+    {
+        "query": "How does the system handle peak load?",
+        "expanded": "How does the system handle peak load? (scalability, auto-scaling, traffic spikes, load balancing)",
+        "result_a": "Our system utilizes Horizontal Pod Autoscaling (HPA) to manage traffic spikes and ensure stability during peak load.",
+        "result_b": "Our system utilizes Horizontal Pod Autoscaling (HPA) to manage traffic spikes and ensure stability during peak load."
+    },
+    {
+        "query": "Tell me about security protocols",
+        "expanded": "Tell me about security protocols (OAuth2, encryption, TLS, identity management)",
+        "result_a": "Security is handled via OAuth2 and JWT tokens, ensuring all API requests are authenticated and encrypted.",
+        "result_b": "Security is handled via OAuth2 and JWT tokens, ensuring all API requests are authenticated and encrypted."
+    },
+    {
+        "query": "How is latency managed?",
+        "expanded": "How is latency managed? (P99 response time, network bottlenecks, throughput)",
+        "result_a": "To minimize system latency, we implement global Edge Caching and optimize database query indexing.",
+        "result_b": "To minimize system latency, we implement global Edge Caching and optimize database query indexing."
+    }
+]
